@@ -1,0 +1,31 @@
+Personal Details:
+Name: B Yaswanth Sandeep
+Date of Birth: 25th Jan 1998
+Native Place: Narasaraopet town, Guntur District, Andhra Pradesh
+
+Education: 
+Schooling: ZPHS Uppalapadu (till 10th class) - 10 GPA (year 2013)
+Intermediate education: Sri Chaitanya, Vijayawada (+1 and +2 or 11th and 12th classes) - 971/1000 (year 2015)
+Bachelors of Technology in Mechanical Engineering - Indian Institute of Technology at Patna (IIT Patna) - 7.27 CGPA (years 2015-2019)
+Master of Technology in Mechanical Engineering - Indian Institute of Technology at Kanpur (IIT Kanpur) - 7.75 CGPA (years 2020-2022)
+
+Publications:
+Development of Computer-Vision-Based Technique for Prestress Measurement in Beams - published in IEEE Transactions on Instrumentation and Measurement journal (IEEE TIM), which has impator factor around 6.
+
+Professional Experience:
+Python Developer Intern:
+Worked as an intern at Pract Works to develop python code for generating LaTeX documents with school level (6th to 10th grade) questions and answers
+
+Data Scientist:
+Joined Decimal Point Analytics as a Data Scientist right after Masters in Jun 2022. I have worked on various projects including
+LLM Finetuning for extractive QA task
+Time Series Forecasting with deep learning
+RAG with hybrid search for financial reports
+GUI automation agent
+Computer Vision - Object tracking, Table structure recognition
+I got promoted to Senior Data Scientist in 2024 at Decimal Point Analytics. Currently working from Nashik office of Decimial Point Analytics in hybrid mode.
+
+Miscellaneous:
+I worked as educator in a few ed-tech firms. Worked as Data Science Mentor at Talent Sprint.
+Got AIR 4102 in JEE 2015, and AIR 208 in GATE ME 2021.  
+My hobbies include building drones, robots, and 3D printers.

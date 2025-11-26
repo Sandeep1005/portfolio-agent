@@ -1,0 +1,7 @@
+venv
+venv/*
+
+repos/*
+rag_index/*
+
+app/__pycache__/*
